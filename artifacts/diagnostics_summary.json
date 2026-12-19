@@ -1,0 +1,41 @@
+{
+  "generated_at_utc": "2026-12-19T21:21:34.538446+00:00",
+  "channel": {
+    "n_tx": 4,
+    "n_rx": 4,
+    "n_fft": 128,
+    "rho": 0.35,
+    "seed": 2026
+  },
+  "channel_estimation_snr22db": {
+    "nmse_ls_db": -23.39,
+    "nmse_mmse_db": -30.18,
+    "mmse_gain_db": 6.79
+  },
+  "spatial_mux_snr22db": {
+    "snr_db": 22.0,
+    "rank_used": 3,
+    "ser_uncompensated": 0.936849,
+    "ser_zero_forcing": 0.110352,
+    "ser_mmse": 0.093945,
+    "ser_svd_precoded": 6.5e-05,
+    "evm_uncompensated_pct": 209.59,
+    "evm_zf_pct": 26.76,
+    "evm_mmse_pct": 22.14,
+    "evm_svd_precoded_pct": 6.72
+  },
+  "iq_capture": {
+    "file": "artifacts/mimo_4x4_ofdm_rx_snr22db.cf32",
+    "samples": 15360,
+    "dtype": "cf32 (interleaved float32 I/Q)",
+    "sha256": "fcf68be46a63d50c4d8def29707d50362709197dcd139e1cbef3c7b8b754247a"
+  },
+  "artifacts": [
+    "artifacts/01_mimo_channel_and_svd.png",
+    "artifacts/02_ls_vs_mmse_nmse.png",
+    "artifacts/03_16qam_constellation_svd_mmse.png",
+    "artifacts/04_zf_vs_mmse_svd_ser_waterfall.png",
+    "artifacts/diagnostics_summary.json",
+    "artifacts/mimo_4x4_ofdm_rx_snr22db.cf32"
+  ]
+}

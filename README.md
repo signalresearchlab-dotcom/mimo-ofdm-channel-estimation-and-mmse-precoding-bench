@@ -42,3 +42,11 @@ pip install numpy matplotlib pytest
 PYTHONPATH=. pytest -v          # 5 passed
 PYTHONPATH=. python3 scripts/generate_diagnostics.py
 ```
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
